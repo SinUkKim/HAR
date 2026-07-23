@@ -19,7 +19,6 @@ import torch
 from torch.utils.data import DataLoader, TensorDataset
 
 HAR_ROOT = Path(__file__).resolve().parents[2]
-PROJECT_ROOT = HAR_ROOT.parent
 
 # HAR 내부의 data_loader/models/utility를 연구 골격의 기본 패키지로 우선 사용합니다. ++
 sys.path.insert(0, str(HAR_ROOT))
@@ -62,10 +61,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--dataset-root",
         type=Path,
-        default=PROJECT_ROOT
-        / "human+activity+recognition+using+smartphones"
-        / "UCI HAR Dataset"
-        / "UCI HAR Dataset",
+        default=HAR_ROOT / "datasets" / "UCI HAR Dataset",
         help="UCI HAR Dataset 폴더 경로입니다. ++",
     )
     parser.add_argument(

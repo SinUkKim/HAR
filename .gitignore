@@ -9,8 +9,7 @@ venv/
 .vscode/
 .idea/
 
-# Datasets and generated artifacts
-datasets/
+# Generated artifacts
 results/
 *.tar
 *.pickle

@@ -33,7 +33,6 @@ from sklearn.preprocessing import label_binarize
 from torch.utils.data import DataLoader, TensorDataset
 
 HAR_ROOT = Path(__file__).resolve().parents[2]
-PROJECT_ROOT = HAR_ROOT.parent
 sys.path.insert(0, str(HAR_ROOT))
 
 from data_loader.uci_har_msncvga import load_msncvga_uci_har
@@ -67,10 +66,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--dataset-root",
         type=Path,
-        default=PROJECT_ROOT
-        / "human+activity+recognition+using+smartphones"
-        / "UCI HAR Dataset"
-        / "UCI HAR Dataset",
+        default=HAR_ROOT / "datasets" / "UCI HAR Dataset",
     )
     return parser.parse_args()
 
