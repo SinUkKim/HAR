@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environments and editors
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Datasets and generated artifacts
+datasets/
+results/
+*.tar
+*.pickle
+*.npz
+
+# Logs
+*.log
